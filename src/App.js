@@ -19,7 +19,7 @@ function App() {
         </h1>
         
         <div className="status-badge">
-          <span className="dot"></span>
+          <span className="dot m"></span>
           Under Construction
         </div>
         
